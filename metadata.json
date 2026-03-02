@@ -1,0 +1,9 @@
+{
+  "name": "Fabric & Stitch",
+  "description": "A premium marketplace for native fabrics featuring 3D visualization, AI-powered style customization, and seamless tailoring services.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation",
+    "microphone"
+  ]
+}
